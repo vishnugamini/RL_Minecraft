@@ -1,0 +1,40 @@
+[
+  {
+    "biome": "forest",
+    "nearby_structure": "village_house",
+    "task": "obtain_iron_pickaxe",
+    "reasoning_path": [
+      "go_to_village",
+      "check_blacksmith",
+      "loot_chest_if_present",
+      "get_wood",
+      "craft_wooden_pickaxe",
+      "mine_stone",
+      "craft_stone_pickaxe",
+      "mine_iron",
+      "smelt_iron",
+      "craft_iron_pickaxe"
+    ]
+  },
+  {
+    "biome": "plains",
+    "nearby_structure": "none",
+    "task": "obtain_stone_pickaxe",
+    "reasoning_path": [
+      "get_wood",
+      "craft_wooden_pickaxe",
+      "mine_stone",
+      "craft_stone_pickaxe"
+    ]
+  },
+  {
+    "biome": "taiga",
+    "nearby_structure": "village_house",
+    "task": "obtain_bed",
+    "reasoning_path": [
+      "go_to_village",
+      "search_houses",
+      "loot_bed_if_present"
+    ]
+  }
+]
